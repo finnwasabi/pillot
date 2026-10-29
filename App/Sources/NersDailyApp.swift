@@ -4,7 +4,7 @@ import SwiftUI
 struct NersDailyApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SpikeView()
         }
     }
 }
